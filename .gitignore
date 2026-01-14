@@ -1,0 +1,41 @@
+# Environment variables
+.env
+
+# IDE
+.idea/
+.vscode/
+*.iml
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log
+
+# Build
+target/
+dist/
+build/
+out/
+*.jar
+*.war
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-error.log*
+package-lock.json
+yarn.lock
+
+# Database
+*.db
+*.sqlite
+
+# Docker volumes
+postgres-data/
+redis-data/
+nacos-mysql-data/
